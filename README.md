@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
   # COSYNTRA Website Design
 
@@ -9,3 +10,6 @@
 
   Run `npm run dev` to start the development server.
   
+=======
+# new2
+>>>>>>> 121e523a8b26a8a2a80d0916b413de0e3ef23643
